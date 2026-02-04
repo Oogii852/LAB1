@@ -1,0 +1,4 @@
+#Wed Feb 04 14:00:21 GMT+08:00 2026
+configuration*?=B476C249F265E44C2C3503AF33C3E6C7D277FD19
+module-resource*?\:checkstyle-suppressions.xml=80157EA4FA85F4B8D1DF8B3E3F0C494EF28A0712
+module-resource*?\:checkstyle-xpath-suppressions.xml=9173A98DB782B7DB6E97515C60F4B31714E18A00
